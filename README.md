@@ -1,6 +1,6 @@
 # Spring Boot Cognitive Skills Assessment
 
-**GitHub Repository:** (https://github.com/it24064-maker/OPEN-BOOK-LONG-CT/blob/main/README.md)
+**GitHub Repository:** https://github.com/it24064-maker/OPEN-BOOK-LONG-CT/blob/main/README.md
 
 ---
 
